@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Weather App</title>
+    <style>
+        body {
+            background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            font-family: Arial;
+        }
+    </style>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 40px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        input {
+            font-size: 20px;
+            padding: 10px;
+            width: 250px;
+            border-radius: 8px;
+            border: none;
+            margin: 10px;
+        }
+        button {
+            font-size: 20px;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;}
+        h2 {font-size: 28px;}
+        h3 {font-size: 22px;}
+    </style>
+</head>
+
+<body id="body">
+    <div class="container">
+
+        <h1>Weather App</h1>
+
+        <input type="text" id="cityInput" placeholder="Enter city name" onkeypress="handleKeyPress(event)">
+
+        <button onclick="getWeather()">Search</button>
+
+        <button onclick="getUserLocation()">Use My Location</button>
+
+        <h3 id="loading"></h3>
+        <h3 id="error"></h3>
+
+        <div id="weatherBox" style="display:none;">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" width="120">
+            <h2 id="temperature"></h2>
+            <h2 id="windspeed"></h2>
+            <h2 id="condition"></h2>
+            <h2 id="time"></h2>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
